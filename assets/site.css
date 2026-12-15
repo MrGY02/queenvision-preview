@@ -651,3 +651,9 @@ a.icard h3{color:var(--forest);text-decoration:underline;text-decoration-color:r
 .person figcaption span{color:var(--muted);font-weight:600}
 .ftr2 .f-kw{color:var(--tea);text-decoration:underline;text-underline-offset:.2em}
 div.eyebrow{display:flex}
+
+/* mbar fit */
+.mbar{grid-template-columns:minmax(0,1fr) minmax(0,1.25fr) auto}
+.mbar .btn{min-width:0;white-space:nowrap;padding-left:.7rem;padding-right:.7rem;gap:.45rem}
+.mbar .mb-mail{width:3.3rem;padding:0}
+@media (max-width:720px){.f-contact b{overflow-wrap:normal;word-break:normal;font-size:clamp(.92rem,3.9vw,1.05rem)}}
