@@ -657,3 +657,8 @@ div.eyebrow{display:flex}
 .mbar .btn{min-width:0;white-space:nowrap;padding-left:.7rem;padding-right:.7rem;gap:.45rem}
 .mbar .mb-mail{width:3.3rem;padding:0}
 @media (max-width:720px){.f-contact b{overflow-wrap:normal;word-break:normal;font-size:clamp(.92rem,3.9vw,1.05rem)}}
+
+/* alignment fix: .page-body must keep the .wrap side padding so content shares the container left edge */
+.wrap.page-body{padding-left:clamp(1.25rem,4vw,2.75rem);padding-right:clamp(1.25rem,4vw,2.75rem)}
+.contact-main{display:grid;gap:clamp(2.5rem,5vw,4rem);min-width:0}
+.contact-where{max-width:46rem;margin:0}
