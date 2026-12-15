@@ -261,7 +261,7 @@ p{margin:0 0 1em}
 .wc{position:relative;border-radius:var(--r);overflow:hidden;min-height:30rem;box-shadow:var(--shadow);background:var(--forest);isolation:isolate}
 .wc img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease),filter .6s}
 .wc::after{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(19,38,25,0) 30%,rgba(19,38,25,.55) 62%,rgba(19,38,25,.93) 100%);transition:opacity .5s}
-.wc .tag-ci{top:.9rem;bottom:auto;right:.9rem}
+.wc::before{content:"";position:absolute;inset:0;z-index:1;background:rgba(19,38,25,.62);opacity:0;transition:opacity .5s var(--ease)}.wc.open::before{opacity:1}@media (hover:hover) and (pointer:fine){.wc:hover::before,.wc:focus-within::before{opacity:1}}.wc .tag-ci{top:.9rem;bottom:auto;right:.9rem}
 .wc-body{position:absolute;left:0;right:0;bottom:0;z-index:2;padding:1.5rem 1.4rem 1.3rem;color:#fff}
 .wc-body .k{font-size:.75rem;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:var(--tea)}
 .wc-body h3{color:#fff;font-size:1.4rem;margin:.35rem 0 .2rem;letter-spacing:-.02em}
