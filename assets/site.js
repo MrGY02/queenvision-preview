@@ -83,3 +83,7 @@ document.querySelectorAll('form.qv-form').forEach(function(form){
 var toc=[].slice.call(document.querySelectorAll('.toc a'));
 if(toc.length&&'IntersectionObserver' in window){var to=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){toc.forEach(function(a){a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id)})}})},{rootMargin:'-30% 0px -60% 0px'});toc.forEach(function(a){var s=document.getElementById(a.getAttribute('href').slice(1));if(s)to.observe(s)})}
 })();
+/* where we serve: quadrant filter */
+(function(){var g=document.querySelector('[data-wws-grid]'),bar=document.querySelector('[data-wws-filter]');if(!g||!bar)return;var cnt=bar.querySelector('[data-wws-count]'),bs=[].slice.call(bar.querySelectorAll('button[data-f]')),cards=[].slice.call(g.querySelectorAll('.ward-card')),N={NW:'Northwest',NE:'Northeast',SE:'Southeast',SW:'Southwest'};bar.hidden=false;
+bs.forEach(function(b){b.addEventListener('click',function(){var f=b.getAttribute('data-f'),n=0;bs.forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});cards.forEach(function(c){var on=f==='all'||(' '+c.getAttribute('data-q')+' ').indexOf(' '+f+' ')>-1;c.hidden=!on;if(on)n++});g.setAttribute('data-f',f);cnt.textContent=f==='all'?'Showing all 8 wards.':'Showing '+n+' wards with parts in '+N[f]+' DC.'})});
+if(location.hash&&/^#ward-\d$/.test(location.hash)){var t=document.querySelector(location.hash);if(t)t.hidden=false}})();
