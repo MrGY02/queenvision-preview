@@ -751,3 +751,4 @@ div.eyebrow{display:flex}
 @media (max-width:560px){.ward-grid,.quad-grid{grid-template-columns:minmax(0,1fr)}.wws-note{flex-direction:column}}
 @media (prefers-reduced-motion:reduce){.ward-card,.qt{transition:none}.ward-card:hover,.qt:hover{transform:none}}
 .wws-head.solo{grid-template-columns:minmax(0,1fr)}.wws-head.solo .h2{max-width:none}.wws-head.solo .lede{max-width:52rem}
+.hero-wws{display:flex;flex-wrap:wrap;align-items:center;gap:.35rem .5rem;margin:.6rem 0 0;font-size:1rem;font-weight:600;color:var(--forest)}.hero-wws>.ico{width:1.1rem;height:1.1rem;color:var(--sage-ink)}.hero-wws a{display:inline-flex;align-items:center;gap:.35rem;min-height:44px;color:var(--forest);font-weight:800;text-decoration:underline;text-underline-offset:.22em}.hero-wws a .arw{width:1rem;height:1rem}.hero-wws a:focus-visible{outline:3px solid var(--forest);outline-offset:3px;border-radius:6px}
