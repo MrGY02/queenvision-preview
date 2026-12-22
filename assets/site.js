@@ -2,7 +2,7 @@
 (function(){
 var root=document.documentElement;
 /* ---- Form backend config (Web3Forms). Replace the key to go live. ---- */
-var QV_FORM={endpoint:'https://api.web3forms.com/submit',accessKey:'ACCESS_KEY_PLACEHOLDER',subject:'New website message - Queenvision',fromName:'Queenvision website'};
+var QV_FORM={endpoint:'https://api.web3forms.com/submit',accessKey:'4aaca0b3-363a-44d8-aa87-c6d376d13c4c',subject:'🔔 New Website Inquiry: Queenvision Health Services',fromName:'🟢 Queenvision Website'};
 /* larger text */
 var K='qv-larger-text',tbs=[].slice.call(document.querySelectorAll('.js-textbtn'));
 function applyT(on){root.classList.toggle('qv-large',on);tbs.forEach(function(b){b.setAttribute('aria-pressed',on?'true':'false');var l=b.querySelector('.lbl');if(l)l.textContent=on?'Normal text':'Larger text';var a=b.querySelector('.aa');if(a)a.textContent=on?'A':'A+';b.title=on?'Back to normal text size':'Make all text 20% larger';});}
@@ -74,8 +74,8 @@ document.querySelectorAll('form.qv-form').forEach(function(form){
   if(sum)sum.classList.remove('show');
   if(form.querySelector('[name=botcheck]').checked)return;
   var done=function(){form.hidden=true;if(ok){ok.classList.add('show');ok.setAttribute('tabindex','-1');ok.focus()}};
-  if(QV_FORM.accessKey==='ACCESS_KEY_PLACEHOLDER'){done();return}
-  var fd=new FormData(form);fd.set('access_key',QV_FORM.accessKey);fd.set('subject',QV_FORM.subject);fd.set('from_name',QV_FORM.fromName);
+  if(!/^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i.test(QV_FORM.accessKey)){done();return}
+  var fd=new FormData(form);fd.set('access_key',QV_FORM.accessKey);fd.set('subject',QV_FORM.subject);fd.set('from_name',QV_FORM.fromName);if(ev2)fd.set('replyto',ev2);
   var btn=form.querySelector('[type=submit]');btn.disabled=true;
   fetch(QV_FORM.endpoint,{method:'POST',headers:{Accept:'application/json'},body:fd}).then(function(r){return r.json()}).then(function(j){btn.disabled=false;if(j&&j.success)done();else throw 0}).catch(function(){btn.disabled=false;if(sum){sum.textContent='Sorry, the message did not go through. Please call 202-538-4426 or email mnche@queenvisionhs.com.';sum.classList.add('show')}});
  });});
