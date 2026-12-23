@@ -786,3 +786,12 @@ div.eyebrow{display:flex}
 /* footer: no hover movement */
 .ftr2 a,.ftr2 button,.ftr2 .cl,.ftr2 .btn{transform:none!important}
 .ftr2 .cl:hover b,.ftr2 .cl:focus-visible b{color:var(--tea)}
+
+/* Practice Found footer credit (matches vitanovawellnessclinic.com .ft-credit) */
+.ftr2 .ft-credit{padding:10px 60px 20px;text-align:center;width:100%}
+.ftr2 .ft-credit-inner{max-width:1280px;margin:0 auto;display:flex;justify-content:center}
+.ftr2 .ft-credit a{display:inline-flex;align-items:center;justify-content:center;gap:8px;text-decoration:none;font-size:11px;line-height:1.4;color:rgba(255,255,255,.55);transition:color .15s;transform:none!important}
+.ftr2 .ft-credit a:hover,.ftr2 .ft-credit a:focus-visible{color:var(--tea);text-decoration:none}
+.ftr2 .ft-credit img{height:20px;width:auto;display:block;opacity:.9;flex-shrink:0}
+.ftr2 .ft-credit a:hover img{opacity:1}
+@media (max-width:768px){.ftr2 .ft-credit{padding:8px 20px 16px}}
